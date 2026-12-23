@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+
+# Playwright generated reports
+playwright-report/
+test-results/
+
+# Environment variables
+.env
+.env.*
