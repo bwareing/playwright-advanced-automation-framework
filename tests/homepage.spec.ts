@@ -23,3 +23,12 @@ if (response === null){
 }
 expect(response.status()).toBe(404);
 })
+
+test('Homepage returns HTML content type' , async ({page}) => {
+ const homePage = new HomePage(page);
+ const response = await homePage.navigate();
+ if (response.headers()['content-type'] === undefined){
+    throw new Error('Content-type undefined')
+ }
+ await expect(response.headers()['content-type']).toContain('text/html'); 
+})
