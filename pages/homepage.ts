@@ -12,7 +12,7 @@ export class HomePage{
     }
 
     async navigate (){
-        await this.page.goto('https://playwright.dev/');
+        return await this.page.goto('https://playwright.dev/');
     }
     async verifyPage(){
         await expect(this.heading).toBeVisible();
